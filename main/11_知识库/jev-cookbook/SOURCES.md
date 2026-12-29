@@ -46,6 +46,7 @@
 | `41-open-annie-jev-avatar/` | [微信公众号「AI for Frontend」Jev 驱动数字人动作解读](https://mp.weixin.qq.com/s/jbE13suqK7C8rnlBDqj6uQ)（整理收录，解读 rehan-remade/open-annie） | `文章快照 2026-10-10` | 1 |
 | `42-jev-1-14/` | [TypeSafe 官方博客「For the builders AND dreamers」](https://typesafe.ai/blog/jev-1-14) + [CEO @CompleteSkeptic 发布推文串](https://x.com/CompleteSkeptic/status/2110488924309348860)（双源合成） | `文章快照 2026-10-14` | 7 |
 | `43-hamel-decision-evals/` | [Hamel Husain「How To Use Decision Models for Evals」](https://hamel.dev/blog/posts/decision-model-evals/)（全文中译，含评测 prompt 附录） | `文章快照 2026-10-21` | 2 |
+| `44-jev-1-16/` | [TypeSafe 官方博客「Jev 1.16: One small step for model number, one giant leap for prod」](https://typesafe.ai/blog/jev-1-16) + [Hacker News #51052794](https://news.ycombinator.com/item?id=51052794) + [官方 Changelog](https://docs.typesafe.ai/changelog)（整理编译） | `文章快照 2026-12-28` | 1 |
 | `laya-model/` | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | `本地接口快照 2026-09-23；模型卡 2026-09-20` | 8 |
 
 ## 收录原则
@@ -89,6 +90,7 @@
 | 29 机器之心 | 无（正文与 8 张配图全文收录）；文末投稿邮箱与转载声明按原文保留意图处理（已在译文头部注明） |
 | 30 情酱 | 无（正文与 25 张配图全文收录，含末尾数据口径声明） |
 | 31 avb | 无（译文与正文 5 图收录）；X 页面框架已丢弃 |
+| 44 Jev 1.16 | 无（正文与要点整理编译收录）；页面外围框架与互动组件已丢弃 |
 | Laya | 不收录约 2.2 GB 的模型权重与 tokenizer / encoder 文件；请按 `laya-model/README.md` 下载或指定本机 checkpoint |
 
 ## 许可
@@ -124,4 +126,5 @@
 | 29 机器之心 | 腾讯/机器之心版权所有；快照仅供学习，转载需联系原公众号授权 |
 | 30 情酱 | 公众号「数字生命情酱」版权所有；快照仅供学习，转载需联系原作者授权 |
 | 31 avb | © @neural_avb（AVB），X 平台发布；译文为非官方社区翻译，仅供学习参考 |
+| 44 Jev 1.16 | TypeSafe AI © 2026 / Y Combinator Hacker News 社区讨论；译文为非官方社区翻译，仅供学习参考 |
 | Laya | ModelScope 模型卡标注 Apache-2.0；上游代码许可请按仓库 LICENSE 执行 |
