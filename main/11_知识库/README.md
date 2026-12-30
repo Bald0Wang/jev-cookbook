@@ -56,6 +56,7 @@ license: "代码、数据或文章的再使用条件"
 | [Jev-as-a-Judge 译文](jev-cookbook/32-omarsar-jev-as-judge/article.md) | 将整段 Agent 运行拆成有界评估问题，设计依据性与动作核查标准 | 作者实践介绍；使用前在自己的任务和标注上检查判定质量 |
 | [Arena 路由评测译文](jev-cookbook/33-arena-jev-router-eval/article.md) | 阅读真实 Agent 会话上的 Jev Router 路由、质量与延迟对照 | 第三方报告快照；结论受任务分布、基线和成本口径限制 |
 | [Unsloth 决策模型训练译文](jev-cookbook/34-unsloth-train-decision-model/article.md) | 从数据格式、训练代码到校准、保存与决策 API 的操作路线 | 官方教程快照；不代表本仓库已复现其中的训练与结果 |
+| [Jev 1.16 LTSafe 发布](jev-cookbook/44-jev-1-16/article.md) | 首个 24 个月长期支持保证决策模型：指令层级安全防御、超长文本状态追踪、多工作区与全球多区域路由 | 厂商官方发布与变更日志 + HN 社区实测；精度提升为厂商自报口径，迁移前需在自有数据上重跑阈值 |
 | Laya 资料 | [架构](jev-cookbook/19-wechat-laya-architecture/article.md)、[开源发布](jev-cookbook/20-wechat-laya-oss-release/article.md)、[榜单报道](jev-cookbook/21-wechat-laya-hf-trending/article.md)、[本地接口](jev-cookbook/laya-model/README.md) | 参数、排行榜和下载信息都要回到当前模型卡复核 |
 | 其他板块 | trader、技能、SDK、飞书研究与公众号文章 | 私有文档或受版权保护的内容不能因被收录就自由再分发 |
 
